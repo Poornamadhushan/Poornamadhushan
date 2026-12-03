@@ -11,7 +11,7 @@
 
 <br>
 
-<!-- COMMUNITY PHOTOS: upload your images to an "assets" folder in this repo -->
+<!-- COMMUNITY PHOTOS: all six images should be cropped to the same size (4:3, e.g. 1200x900) -->
 <table align="center">
   <tr>
     <td width="33%"><img src="assets/photo1.jpeg" alt="Microsoft Student Ambassador event" width="100%"></td>
@@ -20,14 +20,14 @@
   </tr>
   <tr>
     <td width="33%"><img src="assets/photo4.png" alt="Azure and AI session" width="100%"></td>
-    <td width="40%"><img src="assets/photo5.jpg" alt="Student community" width="100%"></td>
-    <td width="40%"><img src="assets/photo6.jpg" alt="Tech event" width="100%"></td>
+    <td width="33%"><img src="assets/photo5.jpg" alt="Student community" width="100%"></td>
+    <td width="33%"><img src="assets/photo6.jpg" alt="Tech event" width="100%"></td>
   </tr>
 </table>
 
 <br>
 
-I'm a **Developper** and **Tech Speaker** focused on artificial intelligence, cloud technologies, and modern application development. I'm driven by curiosity and by helping the next generation of student developers grow.
+I'm a **Developer** and **Tech Speaker** focused on artificial intelligence, cloud technologies, and modern application development. I'm driven by curiosity and by helping the next generation of student developers grow.
 
 As a **Senior Microsoft Student Ambassador**, I lead community events on Microsoft technologies, deliver **Azure and AI sessions**, and mentor new ambassadors as they build their technical and leadership skills. My ambassador journey began in 2024 as an Alpha ambassador and has grown through Beta to Gold.
 
@@ -87,11 +87,33 @@ I'm also the **Founder of Devnox Tech**, where I build AI and cloud solutions us
 
 <br>
 
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cs,js,ts,php,kotlin,c,cpp&perline=9" alt="Languages" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,nodejs,express,django,flask,dotnet&perline=9" alt="Frameworks" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,mysql,mongodb,firebase,azure,aws,gcp,docker,kubernetes&perline=9" alt="Mobile, databases and cloud" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,nginx,jenkins,figma&perline=9" alt="Tools" />
+</p>
+
+<br>
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Poornamadhushan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poornamadhushan&theme=github_dark&hide_border=true&layout=compact" />
+  <img width="100%" alt="GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Poornamadhushan&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img width="32%" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Poornamadhushan&theme=github_dark" />
+  <img width="32%" alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Poornamadhushan&theme=github_dark" />
+  <img width="32%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Poornamadhushan&theme=github_dark" />
 </p>
 
 <p align="center">
