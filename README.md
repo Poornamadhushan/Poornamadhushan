@@ -14,12 +14,12 @@
 <!-- COMMUNITY PHOTOS: upload your images to an "assets" folder in this repo -->
 <table align="center">
   <tr>
-    <td width="33%"><img src="assets/photo1.jpg" alt="Microsoft Student Ambassador event" width="100%"></td>
-    <td width="33%"><img src="assets/photo2.jpg" alt="Speaking session" width="100%"></td>
-    <td width="33%"><img src="assets/photo3.jpg" alt="Community workshop" width="100%"></td>
+    <td width="33%"><img src="assets/photo1.png" alt="Microsoft Student Ambassador event" width="100%"></td>
+    <td width="33%"><img src="assets/photo2.png" alt="Speaking session" width="100%"></td>
+    <td width="33%"><img src="assets/photo3.png" alt="Community workshop" width="100%"></td>
   </tr>
   <tr>
-    <td width="33%"><img src="assets/photo4.jpg" alt="Azure and AI session" width="100%"></td>
+    <td width="33%"><img src="assets/photo4.png" alt="Azure and AI session" width="100%"></td>
     <td width="33%"><img src="assets/photo5.jpg" alt="Student community" width="100%"></td>
     <td width="33%"><img src="assets/photo6.jpg" alt="Tech event" width="100%"></td>
   </tr>
