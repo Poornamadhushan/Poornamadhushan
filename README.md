@@ -11,19 +11,10 @@
 
 <br>
 
-<!-- COMMUNITY PHOTOS: all six images should be cropped to the same size (4:3, e.g. 1200x900) -->
-<table align="center">
-  <tr>
-    <td width="33%"><img src="assets/photo1.jpeg" alt="Microsoft Student Ambassador event" width="100%"></td>
-    <td width="33%"><img src="assets/photo2.png" alt="Speaking session" width="100%"></td>
-    <td width="33%"><img src="assets/photo3.jpeg" alt="Community workshop" width="100%"></td>
-  </tr>
-  <tr>
-    <td width="33%"><img src="assets/photo4.png" alt="Azure and AI session" width="100%"></td>
-    <td width="33%"><img src="assets/photo5.jpg" alt="Student community" width="100%"></td>
-    <td width="33%"><img src="assets/photo6.jpg" alt="Tech event" width="100%"></td>
-  </tr>
-</table>
+<!-- COVER IMAGE: upload your cover to the "assets" folder (recommended size 1600x800) -->
+<p align="center">
+  <img src="assets/cover.png" alt="Poorna Madhushan - community events and speaking sessions" width="100%" />
+</p>
 
 <br>
 
