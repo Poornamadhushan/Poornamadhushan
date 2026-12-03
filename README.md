@@ -1,112 +1,126 @@
-# 👋 Hi, I'm Poorna Madhushan  
-### <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=00FFDD&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+%26+Cloud+Enthusiast;Tech+Speaker;Founder+@+Devnox+Tech" alt="Typing SVG" />
+<h1 align="center">Hey 👋, I'm Poorna Madhushan</h1>
 
-Passionate about building innovative solutions with **AI, Cloud, and Modern Web Development**.  
+<p align="center">
+  <b>Senior Microsoft Student Ambassador | Tech Speaker | Founder @ Devnox Tech | AI & Cloud</b>
+</p>
 
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Poornamadhushan&label=Profile%20views&color=0e75b6&style=flat" />
+  <img alt="Followers" src="https://img.shields.io/github/followers/Poornamadhushan?label=Followers&style=flat&color=2ea043" />
+</p>
 
----
+<br>
 
-## 🚀 About Me
-- 🔭 Working on **AI & Cloud solutions, web & mobile apps**  
-- 👯 Open to **collaborations & tech communities**  
-- 🤝 Exploring **AI integrations & cloud architectures**  
-- 🌱 Learning **Machine Learning, DevOps, modern frameworks**  
-- ⚡ Fun Fact: **Blending tech with creativity**  
+<!-- COMMUNITY PHOTOS: upload your images to an "assets" folder in this repo -->
+<table align="center">
+  <tr>
+    <td width="33%"><img src="assets/photo1.jpg" alt="Microsoft Student Ambassador event" width="100%"></td>
+    <td width="33%"><img src="assets/photo2.jpg" alt="Speaking session" width="100%"></td>
+    <td width="33%"><img src="assets/photo3.jpg" alt="Community workshop" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="assets/photo4.jpg" alt="Azure and AI session" width="100%"></td>
+    <td width="33%"><img src="assets/photo5.jpg" alt="Student community" width="100%"></td>
+    <td width="33%"><img src="assets/photo6.jpg" alt="Tech event" width="100%"></td>
+  </tr>
+</table>
 
----
+<br>
 
-## 📈 Current Projects
-- 🤖 **AI & Automation** – Chatbots & AI tools (Python, OpenAI GPT, Azure)  
-- ☁️ **Cloud Solutions** – Cloud-native apps & microservices  
-- 📱 **Cross-platform Apps** – Flutter & React Native apps  
-- 🌐 **Web Apps** – Laravel, React, Next.js, TailwindCSS  
-- 🔧 **APIs & Microservices** – REST/GraphQL & serverless  
+I'm a **Developper** and **Tech Speaker** focused on artificial intelligence, cloud technologies, and modern application development. I'm driven by curiosity and by helping the next generation of student developers grow.
 
----
+As a **Senior Microsoft Student Ambassador**, I lead community events on Microsoft technologies, deliver **Azure and AI sessions**, and mentor new ambassadors as they build their technical and leadership skills. My ambassador journey began in 2024 as an Alpha ambassador and has grown through Beta to Gold.
 
-## 🌐 Socials  
+I'm also the **Founder of Devnox Tech**, where I build AI and cloud solutions using **Python, Java, AWS, and Azure**, alongside web and cross-platform apps with **React, Next.js, Laravel, Flutter, and React Native**.
 
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/poornamadushan1) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/poorna.madushan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/poorna-madhushan/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@poornamadushan846) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/PoornaMadushan5) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@poornamadushan4662) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Poorna.Madhushan@studentambassadors.com)
+<br>
 
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <b>🎓 Mentorship</b><br><br>
+      Supporting new ambassadors and students in AI, cloud, and modern development
+    </td>
+    <td align="center" width="25%">
+      <b>🎤 Speaking</b><br><br>
+      Azure and AI sessions, workshops, and community events
+    </td>
+    <td align="center" width="25%">
+      <b>🤝 Community</b><br><br>
+      Leading events that help students build practical Microsoft skills
+    </td>
+    <td align="center" width="25%">
+      <b>✍️ Content</b><br><br>
+      Technical articles and videos on Medium and YouTube
+    </td>
+  </tr>
+</table>
 
+<br>
 
- # 💻 Tech Stack:  
+## 🎖️ Certifications
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) 
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) 
-![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) 
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)  
+<!-- Download your official badges from Credly and save them in the assets folder as ai-900.png and gh-900.png -->
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ai-900.png" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)" height="150"><br><br>
+      <b>Azure AI Fundamentals</b><br>
+      Exam AI-900
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/gh-900.png" alt="GitHub Foundations (GH-900)" height="150"><br><br>
+      <b>GitHub Foundations</b><br>
+      Exam GH-900
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
-# 📊 GitHub Stats:  
+## 🛠️ Tech Stack
 
-![](https://github-readme-stats.vercel.app/api?username=Poornamadhushan&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)  
----
-![](https://nirzak-streak-stats.vercel.app/?user=Poornamadhushan&theme=github_dark&hide_border=false)  
----
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Poornamadhushan&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,js,ts,react,nextjs,tailwind,php,laravel,flutter,nodejs,azure,aws,gcp,docker,kubernetes,git,github,figma&perline=10" alt="Tech stack" />
+</p>
 
----
+<br>
 
-### ✍️ Random Dev Quote  
+## 📊 GitHub Stats
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
+<p align="center">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Poornamadhushan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poornamadhushan&theme=github_dark&hide_border=true&layout=compact" />
+</p>
 
----
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Poornamadhushan&theme=github-dark&hide_border=true" />
+</p>
 
-### 🔝 Top Contributed Repo  
+<br>
 
-![](https://github-contributor-stats.vercel.app/api?username=Poornamadhushan&limit=5&theme=dark&combine_all_yearly_contributions=true)  
----
+## 🌐 Connect with me
 
-[![](https://visitcount.itsvg.in/api?id=Poornamadhushan&icon=0&color=0)](https://visitcount.itsvg.in)  
+<p align="center">
+  <a href="https://www.linkedin.com/in/poornamadhushan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/PoornaMadushan5"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://medium.com/@poornamadushan846"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://youtube.com/@poornamadushan4662"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://instagram.com/poorna.madushan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://behance.net/poornamadushan1"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="mailto:Poorna.Madhushan@studentambassadors.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
+<br>
 
-## 💰 You can help me by Donating  
+<p align="center">
+  💬 <i>"Learn, build, and share with the community."</i>
+</p>
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/poornamaduq)  
+<p align="center">
+  <b>Open to collaborations • Speaking opportunities • Mentorship</b>
+</p>
 
----
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
+<p align="center">
+  <a href="https://buymeacoffee.com/poornamaduq">☕ Buy me a coffee</a>
+</p>
