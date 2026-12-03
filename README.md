@@ -60,29 +60,30 @@ I'm also the **Founder of Devnox Tech**, where I build AI and cloud solutions us
 
 ## 🎖️ Certifications
 
-<!-- Download your official badges from Credly and save them in the assets folder as ai-900.png and gh-900.png -->
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <img src="assets/ai-900.png" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)" height="150"><br><br>
+    <td align="center" width="25%">
+      <img src="assets/ai-900.png" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)" height="130"><br><br>
       <b>Azure AI Fundamentals</b><br>
-      Exam AI-900
+      <sub>Microsoft · AI-900</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/gh-900.png" alt="GitHub Foundations (GH-900)" height="150"><br><br>
+    <td align="center" width="25%">
+      <img src="assets/gh-900.png" alt="GitHub Foundations (GH-900)" height="130"><br><br>
       <b>GitHub Foundations</b><br>
-      Exam GH-900
+      <sub>GitHub · GH-900</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/explore-ai.png" alt="Microsoft Explore AI badge" height="130"><br><br>
+      <b>Explore AI</b><br>
+      <sub>Microsoft</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/lfs101-linux.png" alt="Introduction to Linux (LFS101) badge" height="130"><br><br>
+      <b>Introduction to Linux</b><br>
+      <sub>The Linux Foundation · LFS101</sub>
     </td>
   </tr>
 </table>
-
-<br>
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,js,ts,react,nextjs,tailwind,php,laravel,flutter,nodejs,azure,aws,gcp,docker,kubernetes,git,github,figma&perline=10" alt="Tech stack" />
-</p>
 
 <br>
 
